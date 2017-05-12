@@ -1,4 +1,4 @@
-# Introduction
+``# Introduction
 
 This project focuses on combining the functionality of a magnetometer and a GPS chip in order to determine a user's heading and the heading to a destination. The project fulfilled the final project of ECE 387, Embedded System Design, at Miami University.
 
@@ -14,4 +14,15 @@ Hard coded into the device is a set GPS location that will serve as the destinat
 
 ## Magnetometer
 
-The MAG3110 chip on this device reads the magnitude of the magnetic fields around the sensor. The way that 
+The MAG3110 chip on this device reads the magnitude of the magnetic fields around the sensor. The way that the magnetometer works as a compass is the 3-axis sensing ability. This ability allows the magnetometer to sense the changes in direction of the magnetic field. This enabled the ability to detect the heading of the user.
+
+### Logic-Level Converter
+
+The Sparkfun MAG3110 magnetometer only takes 1.95V to 3.6V signals, while the Arduino sends 5V signals. The Arduino can power a 3.3V device, however, it would need a resistor or another means to convert the signals so the magnetometer should be connected directly to the 3.3V from the Arduino and the GND should be connected to the common GND. The Adafruit BSS138 logic level converter is used to quickly and smoothly converts signals to protect the sensor. The SCL (Serial Clock) and SDL (Serial Data) pins will have their signals converted from 3.3V to 5V and vice versa using the logic level converter. The SCL and SDA pins enable the magnetometer to communicate with the Arduino via I¬2C communication. These should be connected to the corresponding pins on the Arduino, SDA to A4 (A1 to B1) and SCL to A5 (A2 to B2). The 5V should connect to the HV (High Voltage) pin while the 3.3V should be connected to the LV (Low Voltage) pin. This will enable the logic level converter to transfer signals between these two voltage levels.
+
+##  GPS
+
+The GPS shield interfaced with the Arduino to connect to satellites. With at least two satellite connections, it continuously collects information about the location of the device. Using the location of the user, the GPS determines the heading toward the location of the destination.
+
+# Assembly
+
