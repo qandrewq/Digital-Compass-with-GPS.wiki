@@ -1,4 +1,4 @@
-``# Introduction
+# Introduction
 
 This project focuses on combining the functionality of a magnetometer and a GPS chip in order to determine a user's heading and the heading to a destination. The project fulfilled the final project of ECE 387, Embedded System Design, at Miami University.
 
@@ -26,3 +26,6 @@ The GPS shield interfaced with the Arduino to connect to satellites. With at lea
 
 # Assembly
 
+The assembly of this device is fairly simple because most of the wiring is taken care of by the shield. The only wiring that is necessary are the connections between the SCL and SDA pins to the logic level converter and pins providing power and to ground the line.
+
+![](http://imgur.com/a/znght)``
