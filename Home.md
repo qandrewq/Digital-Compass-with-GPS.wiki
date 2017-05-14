@@ -29,3 +29,13 @@ The GPS shield interfaced with the Arduino to connect to satellites. With at lea
 The assembly of this device is fairly simple because most of the wiring is taken care of by the shield. The only wiring that is necessary are the connections between the SCL and SDA pins to the logic level converter and pins providing power and to ground the line.
 
 ![](http://i.imgur.com/y1fuwMu.jpg)
+
+# Demonstration
+
+The video below shows the setup of the device.
+
+https://www.youtube.com/watch?v=SYdonZsZND8
+
+The video below shows the use of the device.
+
+https://www.youtube.com/watch?v=NCE1dk7qpTs
